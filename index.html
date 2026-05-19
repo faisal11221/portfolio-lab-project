@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2 class="logo">Portfolio</h2>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <button id="themeBtn" class="theme-btn">Light Mode</button>
+        </ul>
+
+        <div class="menu-btn" id="menuBtn">☰</div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1 id="fullName">Loading...</h1>
+            <h3 id="title"></h3>
+            <p id="aboutText"></p>
+            <a href="#contact" class="main-btn">Contact Me</a>
+        </div>
+
+        <div class="hero-image">
+            <img id="profileImage" src="images/profile.jpg" alt="Profile Image">
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <h2>About Me</h2>
+        <p id="aboutText2"></p>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <h2>Skills</h2>
+        <div class="skills-container" id="skillsContainer"></div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <h2>Projects</h2>
+
+       <div class="project-card" id="project1"></div>
+       <div class="project-card" id="project2"></div>
+       <div class="project-card" id="project3"></div>
+       <div class="project-card" id="project4"></div>
+       <div class="project-card" id="project5"></div>
+    </section>
+
+    <section id="certificates" class="certificates-section">
+        <h2>Certificates</h2>
+
+        <div class="certificates-container">
+            <img src="images/certificate1.jpg" alt="Certificate 1">
+            <img src="images/certificate2.jpg" alt="Certificate 2">
+            <img src="images/certificate3.jpg" alt="Certificate 3">
+            <img src="images/certificate4.jpg" alt="Certificate 4">
+            <img src="images/certificate5.jpg" alt="Certificate 5">
+            <img src="images/certificate6.jpg" alt="Certificate 6">
+            <img src="images/certificate7.jpg" alt="Certificate 7">
+            <img src="images/certificate8.jpg" alt="Certificate 8">
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Contact Me</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
